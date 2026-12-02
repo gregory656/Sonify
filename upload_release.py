@@ -17,7 +17,7 @@ These builds were compiled specifically for open-source repositories like **Izzy
 | **FOSS** | No Ads · No Firebase · No proprietary libs | ~8.8 MB |
 | **GMS**  | Full features with Cast, Ads (Google services) | ~25 MB |
 
-> ⚠️ The full **Play Store** release (41 MB) is separate and available on the [main v13.0.0 release](https://github.com/gideongeny/Yung-Music/releases).
+> The full **Play Store** release (41 MB) is separate and available on the [main v13.0.0 release](https://github.com/gideongeny/Yung-Music/releases).
 
 ### FOSS Compliance Changes
 - ✅ AdMob & Firebase removed from FOSS flavor
